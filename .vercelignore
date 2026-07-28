@@ -1,0 +1,11 @@
+.venv/
+venv/
+env/
+.env/
+data/*.csv
+data/*.db
+output/
+.git/
+sql/
+*.pyc
+__pycache__/

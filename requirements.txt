@@ -1,0 +1,23 @@
+# Online Food Delivery Analysis - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Streamlit Dashboard
+streamlit>=1.28.0
+
+# Data Download
+gdown>=4.7.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Statistics
+scipy>=1.10.0
